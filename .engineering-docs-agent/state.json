@@ -1,8 +1,8 @@
 {
   "version": "1",
   "last_successful_run": {
-    "head_sha": "39fa71a8f0b32ff0c46c4e5e39c8a57ea7054cf9",
-    "completed_at": "2026-11-28T16:07:07.985757+00:00"
+    "head_sha": "9986f4dcbb617a3a1c2a3df354d98a4cc46c6225",
+    "completed_at": "2026-11-29T16:10:34.965219+00:00"
   },
   "dismissed_gap_flags": {},
   "skipped_prs": [
