@@ -1,7 +1,7 @@
 {
   "current_run": {
-    "started_at": "2026-12-07T20:42:13.500488+00:00",
-    "head_sha": "972d0d62ff181f3e35fdeb907902bf983c3d891b",
+    "started_at": "2026-12-08T19:27:51.614326+00:00",
+    "head_sha": "3f1a975f5c2656bea55868453dc2a2095bab12ac",
     "partial": false,
     "partial_reasons": [
       "prose_contamination_rescued: source-collector"
