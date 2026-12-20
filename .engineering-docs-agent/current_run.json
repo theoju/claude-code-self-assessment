@@ -1,9 +1,15 @@
 {
   "current_run": {
-    "started_at": "2026-12-13T22:46:00.635522+00:00",
-    "head_sha": "45b1416c6c3ace0652627623c181a2ea49c55eee",
-    "partial": false,
-    "partial_reasons": [],
+    "started_at": "2026-12-20T13:12:31.116973+00:00",
+    "head_sha": "4c3cba926527a49498bd86f5bc440a3cef678ecb",
+    "partial": true,
+    "partial_reasons": [
+      "source_collector_invalid: returned None"
+    ],
+    "blind": true,
+    "blind_reasons": [
+      "source_collector_invalid: returned None"
+    ],
     "fact_check_warnings": [],
     "source_drift": [],
     "citation_drift": {
